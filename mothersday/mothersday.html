@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>💗母亲节快乐！💗</title>
+
+	<!-- Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap"
+		rel="stylesheet">
+
+	<!-- Libraries -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+	<link rel="icon" href="emoji.png?v=10086" type="image/png">
+	<link rel="shortcut icon" href="emoji.png?v=10086" type="image/png">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<!-- Ambient Background -->
+	<div class="ambient-bg">
+		<div class="cursor-light"></div>
+		<div class="orb orb-1"></div>
+		<div class="orb orb-2"></div>
+		<div class="orb orb-3"></div>
+		<div class="particles" id="particles-container"></div>
+	</div>
+
+	<!-- Loading Screen -->
+	<div id="loader">
+		<div class="loader-content">
+			<h1 class="reveal-text">惊喜正在准备中……</h1>
+			<div class="progress-bar">
+				<div class="progress"></div>
+			</div>
+		</div>
+	</div>
+
+	<main class="main-container">
+		<div id="card-wrapper">
+			<div id="card">
+				<!-- Inside of the Card -->
+				<div id="card-inside">
+					<div class="wrap">
+						<div class="inside-content">
+							<p class="wish-title" style="font-size: 1.7rem !important; font-weight: normal !important; line-height: 1.2 !important;">母亲节快乐！</p>
+							<div class="wish-text" id="typing-container">
+								<p class="typing-line" id="line-1"></p>
+								<p class="typing-line" id="line-2"></p>
+								<p class="typing-line" id="line-3"></p>
+							</div>
+							<p class="signed" style="font-size: 1.1rem !important; font-weight: 800 !important; line-height: 1.4 !important;">
+    							亲爱的，
+    							<br>
+    							<span class="name" id="signature" style="font-size: 1.8rem !important; font-weight: 800 !important;">苏妃</span>
+    							<span class="heart-icon" id="heart-trigger">❤</span>
+							</p>
+							<a href="mothersday2.html" id="reveal-surprise-btn" class="mini-surprise-btn"
+   								style="display: inline-flex; opacity: 1; transform: translateY(0); text-decoration: none;">
+    							<span>查看最后的惊喜</span>
+    							<span class="icon">🎁</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Front of the Card -->
+				<div id="card-front">
+					<div class="wrap">
+						<div class="front-content">
+							<h1 class="main-title">
+    							<span class="big-title">母亲节<br>快乐!</span>
+    							<br>
+    							<span class="highlight small-title">妈妈</span>
+							</h1>
+							<div class="front-icon">🤍</div>
+						</div>
+					</div>
+
+					<div class="card-controls">
+						<button id="open" class="btn-interact">翻开卡片</button>
+						<button id="close" class="btn-interact">关闭卡片</button>
+					</div>
+
+					<!-- Back of the Front Cover (Inside Polaroid) -->
+					<div class="card-front_inside">
+						<div class="polaroid-wrapper">
+							<div class="polaroid">
+								<div class="img-frame" style="background-image: url('./img/girl1.jpg')"></div>
+								<div class="polaroid-caption">永远爱你</div>
+							</div>
+						</div>
+						<div class="card-overlay"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="navigation-hint">
+			<div class="divider">
+				<span class="dot"></span>
+				<span class="dot"></span>
+				<span class="dot"></span>
+			</div>
+			<p class="hint-text">还没有结束噢...</p>
+			<a href="bbd.html" class="next-page-btn">
+				<span class="btn-text">点击解锁最终的惊喜</span>
+				<span class="arrow-circle">→</span>
+			</a>
+		</div>
+	</main>
+
+	<!-- Final Cinematic Ending Overlay -->
+	<div id="ending-scene">
+		<div class="ending-content">
+			<h2 class="ending-title">感谢你为这个家的付出...</h2>
+			<p class="ending-sub">愿妈妈每天都开心，永远健康、快乐、漂亮。</p>
+			<div class="ending-actions">
+				<a href="bbd.html" class="next-page-btn explore-btn">
+					<span class="btn-text">查看最后的惊喜</span>
+					<span class="arrow-circle">→</span>
+				</a>
+				<button id="replay-btn" class="secondary-btn">关闭页面</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="index.js"></script>
+</body>
+
+</html>
